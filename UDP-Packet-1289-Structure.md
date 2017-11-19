@@ -1,4 +1,4 @@
-UDP packet structure (f1 2017 1389 bytes)
+UDP packet structure (f1 2017 1289 bytes)
 =========================================
 
 ### Table with addresses
